@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Classic T-Shirt",
+    "price": 19.99,
+    "category": "Men",
+    "image": "images/tshirt.jpg",
+    "stock": 10,
+    "description": "Soft cotton T-shirt in various colors."
+  },
+  {
+    "id": 2,
+    "name": "Blue Jeans",
+    "price": 49.99,
+    "category": "Women",
+    "image": "images/jeans.jpg",
+    "stock": 8,
+    "description": "Slim-fit blue jeans, high quality denim."
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "price": 79.99,
+    "category": "Kids",
+    "image": "images/shoes.jpg",
+    "stock": 5,
+    "description": "Comfortable and stylish running shoes."
+  }
+]

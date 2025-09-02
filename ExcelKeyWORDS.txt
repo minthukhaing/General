@@ -1,0 +1,2 @@
+=IF(LEFT(A2,5)="မောင်", RIGHT(A2,LEN(A2)-5), IF(LEFT(A2,1)="မ", RIGHT(A2,LEN(A2)-1), A2))
+=IF(LEFT(A2,5)="မောင်", RIGHT(A2,LEN(A2)-5), IF(LEFT(A2,1)="မ", RIGHT(A2,LEN(A2)-1), IF(LEFT(A2,2)="ဦး", RIGHT(A2,LEN(A2)-2), A2)))

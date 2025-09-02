@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<head>
+    <h1>Login Page</h1>
+</head>
+
+<body class="continer-box">
+    <form action="/" method="post">
+        <div>
+            <label for="username">Username:</label>
+            <input type="text" , name="username" placeholder="Username" required>
+        </div>
+        <div>
+            <label for="password">Password:</label>
+            <input type="password" name="password" placeholder="Password" id="password" required>
+        </div>
+        <div>
+            <button type="reset" name="reset" id="reset">Reset</button>
+            <button type="submit" name="submit" id="submit">Login</button>
+
+        </div>
+        <p class="footer-text"> Don't have an account? <a href="/register">Register here</a></p>
+        <p class="footer-text"> <a href="/forgot-password">Forgot Password?</a></p>
+
+    </form>
+</body>
+
+</html>

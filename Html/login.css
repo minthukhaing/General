@@ -1,0 +1,62 @@
+.continer-box {
+    font-family: Arial, sans-serif;
+    background-color: lab(67.63% -37.14 67.99);
+    margin: auto;
+    padding: 100px;
+    width: 400px;
+    height: 90vh;
+}
+
+h1 {
+    text-align: center;
+    color: #3c02b0;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+    background: #a80024;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="checkbox"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #090ca6;
+}
+
+button {
+    width: 48%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: hwb(247 2% 9% / 0.943);
+    color: white;
+    cursor: pointer;
+}
+
+button[type="reset"] {
+    background-color: #0dad0d;
+}
+
+button:hover {
+    opacity: 1;
+}
+
+.footer-text {
+    font-size: 14px;
+    color: darkblue;
+    text-align: center;
+    margin-top: 20px;
+}

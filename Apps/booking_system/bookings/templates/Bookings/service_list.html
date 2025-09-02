@@ -1,0 +1,6 @@
+<h1>Available Services</h1>
+<ul>
+    {% for service in services %}
+        <li><a href="{% url 'time_slot_list' service.id %}">{{ service.name }}</a></li>
+    {% endfor %}
+</ul>

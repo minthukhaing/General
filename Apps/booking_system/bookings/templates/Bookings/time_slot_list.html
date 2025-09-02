@@ -1,0 +1,9 @@
+<h1>Available Time Slots for {{ service.name }}</h1>
+<ul>
+    {% for slot in available_slots %}
+        <li>
+            {{ slot.start_time }} - {{ slot.end_time }}
+            <a href="{% url 'book_appointment' slot.id %}">Book Now</a>
+        </li>
+    {% endfor %}
+</ul>

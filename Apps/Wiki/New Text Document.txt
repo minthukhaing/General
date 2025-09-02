@@ -1,0 +1,60 @@
+import wikipediaapi
+import re
+
+wiki = wikipediaapi.Wikipedia(
+    language='my',
+    user_agent='BurmeseCorpusBuilder/1.0 (minthumay86@gmail.com)'
+)
+
+pages = [ 
+"ဪ",
+ "ဿဒမကျွန်းရွာ၊ စစ်ကုန်း",
+ "၀",
+ "၀ ဇန်နဝါရီ",
+ "၀ မတ်",
+ "၀၃၀၇ စစ်ဆင်ရေး"
+]
+def clean_text(text):
+    return re.sub(r'\s+', ' ', text).strip()
+
+with open("D:\\myWiki\တင်မောင်င်.txt", "w", encoding="utf-8") as f:
+    for title in pages:
+        page = wiki.page(title)
+        if page.exists():
+            content = clean_text(page.text)
+            f.write(content + "\n")
+            print(f"✅ Downloaded: {title}")
+---------------------------------------------------------------------------
+import os
+
+# Input folder path
+input_folder_path = r'C:\\Users\\user\\Desktop\Wiki\\input'
+
+# Output folder path
+output_folder_path = r'C:\Users\user\Desktop\Wiki\Output'
+
+# Make sure the output folder exists, if not, create it
+os.makedirs(output_folder_path, exist_ok=True)
+
+# Get all .txt files in the input folder
+input_files = [f for f in os.listdir(input_folder_path) if f.endswith('.txt')]
+
+# Loop over each file and process it
+for input_file in input_files:
+    input_file_path = os.path.join(input_folder_path, input_file)
+    
+    # Open the input file with 'utf-8' encoding
+    with open(input_file_path, 'r', encoding='utf-8') as file:
+        lines = [f'{line.strip()}' for line in file]
+    
+    # Create output file name
+    output_file_name = f"output_{input_file}"
+    output_file_path = os.path.join(output_folder_path, output_file_name)
+   
+    with open(output_file_path, 'w', encoding='utf-8') as file:
+        for index, item in enumerate(lines):
+            file.write(f'"{item}"')
+            if index < len(lines) - 1:
+                file.write(',\n ')
+    
+    print(f"✔ Data written to {output_file_path}")
